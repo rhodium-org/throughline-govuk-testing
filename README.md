@@ -25,6 +25,23 @@ assistive-technology combinations)", and so on — checked structurally when
 [throughline](https://pypi.org/project/throughline/) 3.11.0 or later; an older `tl` reports the
 reference as `namespace-unresolved`.
 
+## Before you rely on this
+
+**This source is deliberately not ratified.** It is a transcription of a published
+standard, not expert advice. Nobody here has judged whether a clause is right for your work.
+
+You can borrow it as it stands while you explore. Before you rely on it in production,
+make your own copy, have someone qualified check and ratify the items you use, and point
+your project at a tag of that copy. `tl check --deep-strict` (throughline 6.4.0 or later)
+names the items that still need ratifying.
+[Adopting a published source](https://github.com/rhodium-org/throughline/blob/main/ADOPTING_SOURCES.md)
+gives the steps.
+
+- **Checking an item:** find its page (`attrs.source_ref`) in [GOV.UK Service
+  Manual](https://www.gov.uk/service-manual/technology).
+- **Sharing your copy:** the text is Crown copyright, under the Open Government Licence
+  v3.0. Keep the acknowledgement in [NOTICE](NOTICE).
+
 ## Shape
 
 One root intent → 6 Service Manual page `user_requirement`s → 47 guidance-point
